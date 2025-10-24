@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Government Technical College - Excellence in Technical Education
+    </title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Dark Mode Toggle -->
+    <div class="theme-toggle" id="themeToggle">
+      <i class="fas fa-moon" id="themeIcon"></i>
+    </div>
+
+    <!-- Notice Ticker -->
+    <div class="notice-ticker" id="noticeTicker">
+      <div class="ticker-content">
+        <span class="ticker-item"
+          >📢 New admissions open for 2024-25 academic year</span
+        >
+        <span class="ticker-item"
+          >🎓 Placement drive for final year students starting next week</span
+        >
+        <span class="ticker-item"
+          >📚 Library will remain open during holidays for exam
+          preparation</span
+        >
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-brand">
+          <img
+            src="https://via.placeholder.com/50x50/2563eb/ffffff?text=GTC"
+            alt="GTC Logo"
+            class="nav-logo"
+          />
+          <span class="nav-title">Government Technical College</span>
+        </div>
+
+        <div class="nav-menu" id="navMenu">
+          <a href="#home" class="nav-link active">Home</a>
+          <div class="nav-dropdown">
+            <a href="#about" class="nav-link"
+              >About <i class="fas fa-chevron-down"></i
+            ></a>
+            <div class="dropdown-content">
+              <a href="#about">About Us</a>
+              <a href="#vision">Vision & Mission</a>
+              <a href="#leadership">Leadership</a>
+            </div>
+          </div>
+          <div class="nav-dropdown">
+            <a href="#courses" class="nav-link"
+              >Courses <i class="fas fa-chevron-down"></i
+            ></a>
+            <div class="dropdown-content">
+              <a href="#engineering">Engineering</a>
+              <a href="#diploma">Diploma</a>
+              <a href="#certificate">Certificate</a>
+            </div>
+          </div>
+          <a href="#notices" class="nav-link">Notices</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+
+        <div class="nav-buttons">
+          <button class="btn btn-outline">Student Portal</button>
+          <button class="btn btn-primary">Apply Now</button>
+        </div>
+
+        <div class="nav-toggle" id="navToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-background">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <h1 class="hero-title">A Great Place To Learn</h1>
+        <p class="hero-subtitle">
+          Empowering tomorrow's innovators with cutting-edge technical education
+          and industry-ready skills
+        </p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary btn-large">Explore Courses</button>
+          <button class="btn btn-outline btn-large">
+            Watch Video <i class="fas fa-play"></i>
+          </button>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-number">95%</div>
+          <div class="stat-label">Placement Rate</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">15+</div>
+          <div class="stat-label">Programs</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Expert Faculty</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notice Board Section -->
+    <section id="notices" class="notices-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Latest Updates</h2>
+          <p>
+            Stay informed with our latest announcements and important notices
+          </p>
+        </div>
+
+        <div class="notices-grid">
+          <div class="notice-card urgent">
+            <div class="notice-badge">Urgent</div>
+            <h3>Examination Schedule Released</h3>
+            <p>
+              Final semester examination schedule for all departments has been
+              published.
+            </p>
+            <div class="notice-meta">
+              <span class="notice-date"
+                ><i class="fas fa-calendar"></i> Oct 20, 2024</span
+              >
+              <a href="#" class="notice-link"
+                >Read More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="notice-card">
+            <h3>Industry Expert Lecture Series</h3>
+            <p>
+              Join us for an exclusive lecture series featuring industry leaders
+              and innovators.
+            </p>
+            <div class="notice-meta">
+              <span class="notice-date"
+                ><i class="fas fa-calendar"></i> Oct 18, 2024</span
+              >
+              <a href="#" class="notice-link"
+                >Read More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="notice-card">
+            <h3>Workshop on Emerging Technologies</h3>
+            <p>
+              Free workshop on AI, IoT, and Blockchain for all students. Limited
+              seats available.
+            </p>
+            <div class="notice-meta">
+              <span class="notice-date"
+                ><i class="fas fa-calendar"></i> Oct 15, 2024</span
+              >
+              <a href="#" class="notice-link"
+                >Read More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <button class="btn btn-outline">View All Notices</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content">
+            <div class="section-tag">About Us</div>
+            <h2>Excellence in Technical Education Since 1985</h2>
+            <p>
+              Our Government Technical College has been at the forefront of
+              technical education, producing skilled professionals who drive
+              innovation and technological advancement in our nation.
+            </p>
+
+            <div class="about-features">
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="feature-content">
+                  <h4>Industry-Aligned Curriculum</h4>
+                  <p>
+                    Our programs are designed in collaboration with industry
+                    experts to ensure job readiness.
+                  </p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-users"></i>
+                </div>
+                <div class="feature-content">
+                  <h4>Expert Faculty</h4>
+                  <p>
+                    Learn from experienced professionals and academic experts in
+                    their respective fields.
+                  </p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-cogs"></i>
+                </div>
+                <div class="feature-content">
+                  <h4>State-of-the-Art Labs</h4>
+                  <p>
+                    Access to modern equipment and technology for hands-on
+                    learning experience.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <button class="btn btn-primary">Learn More About Us</button>
+          </div>
+
+          <div class="about-media">
+            <div class="media-container">
+              <img
+                src="https://via.placeholder.com/600x400/2563eb/ffffff?text=College+Campus"
+                alt="College Campus"
+                class="about-image"
+              />
+              <div class="media-overlay">
+                <button class="play-button" id="playButton">
+                  <i class="fas fa-play"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Courses</h2>
+          <p>
+            Explore our comprehensive range of technical programs designed for
+            the modern industry
+          </p>
+        </div>
+
+        <div class="courses-filter">
+          <button class="filter-btn active" data-filter="all">
+            All Courses
+          </button>
+          <button class="filter-btn" data-filter="engineering">
+            Engineering
+          </button>
+          <button class="filter-btn" data-filter="diploma">Diploma</button>
+          <button class="filter-btn" data-filter="certificate">
+            Certificate
+          </button>
+        </div>
+
+        <div class="courses-grid">
+          <div class="course-card" data-category="engineering">
+            <div class="course-image">
+              <img
+                src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=Computer+Science"
+                alt="Computer Science"
+              />
+              <div class="course-overlay">
+                <div class="course-badge">B.Tech</div>
+              </div>
+            </div>
+            <div class="course-content">
+              <h3>Computer Science & Engineering</h3>
+              <p>
+                Master the fundamentals of programming, algorithms, and software
+                development with cutting-edge technologies.
+              </p>
+              <div class="course-meta">
+                <span class="course-duration"
+                  ><i class="fas fa-clock"></i> 4 Years</span
+                >
+                <span class="course-seats"
+                  ><i class="fas fa-users"></i> 60 Seats</span
+                >
+              </div>
+              <div class="course-actions">
+                <button class="btn btn-outline btn-small">View Details</button>
+                <button class="btn btn-primary btn-small">Apply Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="course-card" data-category="engineering">
+            <div class="course-image">
+              <img
+                src="https://via.placeholder.com/400x250/10b981/ffffff?text=Electronics"
+                alt="Electronics"
+              />
+              <div class="course-overlay">
+                <div class="course-badge">B.Tech</div>
+              </div>
+            </div>
+            <div class="course-content">
+              <h3>Electronics & Communication</h3>
+              <p>
+                Dive into the world of electronics, telecommunications, and
+                embedded systems design.
+              </p>
+              <div class="course-meta">
+                <span class="course-duration"
+                  ><i class="fas fa-clock"></i> 4 Years</span
+                >
+                <span class="course-seats"
+                  ><i class="fas fa-users"></i> 60 Seats</span
+                >
+              </div>
+              <div class="course-actions">
+                <button class="btn btn-outline btn-small">View Details</button>
+                <button class="btn btn-primary btn-small">Apply Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="course-card" data-category="diploma">
+            <div class="course-image">
+              <img
+                src="https://via.placeholder.com/400x250/f59e0b/ffffff?text=Mechanical"
+                alt="Mechanical"
+              />
+              <div class="course-overlay">
+                <div class="course-badge">Diploma</div>
+              </div>
+            </div>
+            <div class="course-content">
+              <h3>Mechanical Engineering</h3>
+              <p>
+                Learn the principles of design, manufacturing, and maintenance
+                of mechanical systems.
+              </p>
+              <div class="course-meta">
+                <span class="course-duration"
+                  ><i class="fas fa-clock"></i> 3 Years</span
+                >
+                <span class="course-seats"
+                  ><i class="fas fa-users"></i> 40 Seats</span
+                >
+              </div>
+              <div class="course-actions">
+                <button class="btn btn-outline btn-small">View Details</button>
+                <button class="btn btn-primary btn-small">Apply Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="course-card" data-category="diploma">
+            <div class="course-image">
+              <img
+                src="https://via.placeholder.com/400x250/8b5cf6/ffffff?text=Civil"
+                alt="Civil"
+              />
+              <div class="course-overlay">
+                <div class="course-badge">Diploma</div>
+              </div>
+            </div>
+            <div class="course-content">
+              <h3>Civil Engineering</h3>
+              <p>
+                Build the foundation for infrastructure development and
+                construction management.
+              </p>
+              <div class="course-meta">
+                <span class="course-duration"
+                  ><i class="fas fa-clock"></i> 3 Years</span
+                >
+                <span class="course-seats"
+                  ><i class="fas fa-users"></i> 40 Seats</span
+                >
+              </div>
+              <div class="course-actions">
+                <button class="btn btn-outline btn-small">View Details</button>
+                <button class="btn btn-primary btn-small">Apply Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="course-card" data-category="certificate">
+            <div class="course-image">
+              <img
+                src="https://via.placeholder.com/400x250/ef4444/ffffff?text=Web+Dev"
+                alt="Web Development"
+              />
+              <div class="course-overlay">
+                <div class="course-badge">Certificate</div>
+              </div>
+            </div>
+            <div class="course-content">
+              <h3>Web Development</h3>
+              <p>
+                Master modern web technologies and frameworks to build dynamic
+                web applications.
+              </p>
+              <div class="course-meta">
+                <span class="course-duration"
+                  ><i class="fas fa-clock"></i> 6 Months</span
+                >
+                <span class="course-seats"
+                  ><i class="fas fa-users"></i> 30 Seats</span
+                >
+              </div>
+              <div class="course-actions">
+                <button class="btn btn-outline btn-small">View Details</button>
+                <button class="btn btn-primary btn-small">Apply Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="course-card" data-category="certificate">
+            <div class="course-image">
+              <img
+                src="https://via.placeholder.com/400x250/06b6d4/ffffff?text=Digital+Marketing"
+                alt="Digital Marketing"
+              />
+              <div class="course-overlay">
+                <div class="course-badge">Certificate</div>
+              </div>
+            </div>
+            <div class="course-content">
+              <h3>Digital Marketing</h3>
+              <p>
+                Learn the art and science of digital marketing in the modern
+                business landscape.
+              </p>
+              <div class="course-meta">
+                <span class="course-duration"
+                  ><i class="fas fa-clock"></i> 4 Months</span
+                >
+                <span class="course-seats"
+                  ><i class="fas fa-users"></i> 25 Seats</span
+                >
+              </div>
+              <div class="course-actions">
+                <button class="btn btn-outline btn-small">View Details</button>
+                <button class="btn btn-primary btn-small">Apply Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Campus Life</h2>
+          <p>Glimpses of our vibrant campus and student activities</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img
+              src="https://via.placeholder.com/400x300/2563eb/ffffff?text=Campus+View"
+              alt="Campus View"
+            />
+            <div class="gallery-overlay">
+              <h4>Modern Campus</h4>
+              <p>State-of-the-art facilities</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://via.placeholder.com/400x300/10b981/ffffff?text=Lab+Session"
+              alt="Lab Session"
+            />
+            <div class="gallery-overlay">
+              <h4>Hands-on Learning</h4>
+              <p>Advanced laboratory sessions</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://via.placeholder.com/400x300/f59e0b/ffffff?text=Students"
+              alt="Students"
+            />
+            <div class="gallery-overlay">
+              <h4>Student Activities</h4>
+              <p>Vibrant campus life</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://via.placeholder.com/400x300/8b5cf6/ffffff?text=Workshop"
+              alt="Workshop"
+            />
+            <div class="gallery-overlay">
+              <h4>Technical Workshops</h4>
+              <p>Industry expert sessions</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://via.placeholder.com/400x300/ef4444/ffffff?text=Library"
+              alt="Library"
+            />
+            <div class="gallery-overlay">
+              <h4>Digital Library</h4>
+              <p>Extensive learning resources</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://via.placeholder.com/400x300/06b6d4/ffffff?text=Sports"
+              alt="Sports"
+            />
+            <div class="gallery-overlay">
+              <h4>Sports Complex</h4>
+              <p>Recreation and fitness</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <div class="footer-brand">
+              <img
+                src="https://via.placeholder.com/60x60/ffffff/2563eb?text=GTC"
+                alt="GTC Logo"
+                class="footer-logo"
+              />
+              <h3>Government Technical College</h3>
+              <p>
+                Empowering minds, building futures through quality technical
+                education and innovation.
+              </p>
+            </div>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" aria-label="Twitter"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a href="#" aria-label="YouTube"
+                ><i class="fab fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#courses">Courses</a></li>
+              <li><a href="#admissions">Admissions</a></li>
+              <li><a href="#placements">Placements</a></li>
+              <li><a href="#faculty">Faculty</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Student Services</h4>
+            <ul>
+              <li><a href="#portal">Student Portal</a></li>
+              <li><a href="#library">Digital Library</a></li>
+              <li><a href="#results">Exam Results</a></li>
+              <li><a href="#scholarships">Scholarships</a></li>
+              <li><a href="#grievance">Grievance Cell</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Contact Info</h4>
+            <div class="contact-info">
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>123 Education Street, Tech City, State 123456</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+91 98765 43210</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@gtc.edu.in</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-clock"></i>
+                <span>Mon - Fri: 9:00 AM - 5:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-bottom-content">
+            <p>
+              &copy; 2024 Government Technical College. All rights reserved.
+            </p>
+            <div class="footer-links">
+              <a href="#privacy">Privacy Policy</a>
+              <a href="#terms">Terms of Service</a>
+              <a href="#accessibility">Accessibility</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
